@@ -37,7 +37,7 @@
 14. Do not send the Admins/Mods PMs for help, this is a group. Do not send the Admins/Mods unsolicated friend requests.
 
 15. The group's purpose is not member self-promotion.  
-     1). If your first post is you promoting your youtube channel, blog, Facebook Page/Group it will likely be your first and last post in the group;  
+     1). If your first post is you promoting your youtube channel, personal blog(video or written), Facebook Page/Group, etc. it will likely be your first and last post in the group;  
      2). We support regular member's blogs, etc. once they are vetted for quality; and    
      3). We encourage member's to show project of interest. If you create a project using Python, please ensure to include the link to your code repo on GitHub, Bitbucket, Gitlab etc..
 
