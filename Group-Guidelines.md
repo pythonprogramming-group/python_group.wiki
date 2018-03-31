@@ -4,9 +4,9 @@
 
 3. **Do not paste your code into a post, with Python indentation == code**; FB removes critical formatting. If your code contains indentation, or is longer than 5 lines, then use of a pastebin is mandatory. Options for sharing your code in a post, choose 1 of the following methods:    
      1). [repl.it](https://repl.it/languages/python3) Repl allows you to run, save code, and share code;  
-     2). Use a code pastebin service/website like, http://dpaste.de/ , https://gist.github.com/, etc. Using a pastebin service is simple, it uses copy + paste. 
-     3). The fact that you may not know how to use it, is no excuse, it is simple, copy + paste, like the name implies. If you do not know how to use a pastebin, detailed steps are linked here => [How to Use a Pastebin](https://github.com/pythonprogramming-group/python_group/wiki/How-To-Use-Pastebin); or  
-     3). Link to your **github**, or **bitbucket** repo  
+     2). Use a code pastebin service/website like, http://dpaste.de/ , https://gist.github.com/, etc. Using a pastebin service is simple, it uses copy + paste;     
+     3). The fact that you may not know how to use a paste bin service, is no excuse. Usage is simple, copy + paste, like the name implies. If you do not know how to use a pastebin, detailed steps are linked here => [How to Use a Pastebin](https://github.com/pythonprogramming-group/python_group/wiki/How-To-Use-Pastebin); or  
+     4). Link to your **github**, or **bitbucket** repo  
      **Notes:**  
       1) **Do not upload code files**, posts with attachments will be removed without warning; and.   
       2) You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable 
