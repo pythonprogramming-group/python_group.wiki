@@ -8,9 +8,9 @@
      3). The fact that you may not know how to use a paste bin service, is no excuse. Usage is simple, copy + paste, like the name implies. If you do not know how to use a pastebin, detailed steps are linked here => [How to Use a Pastebin](https://github.com/pythonprogramming-group/python_group/wiki/How-To-Use-Pastebin); or  
      4). Link to your **github**, or **bitbucket** repo  
      **Notes:**  
-      1) **Do not upload code files**, posts with attachments will be removed without warning; and.   
-      2) You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable 
-      3) All code forums require use a pastebin, or code formatting, regardless of your level of learning
+      1) **Do not upload code files**, posts with attachments will be removed without warning;   
+      2) You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable; and   
+      3) All code forums require use a pastebin, or code formatting, regardless of level of learning.
  
 4. If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
 
