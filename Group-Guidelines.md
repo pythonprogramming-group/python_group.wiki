@@ -26,8 +26,8 @@
 
 10. **Commenting on posts** Comments should be related to the post.   
      1). If you want to give meaningful help, please use the approach of trying to guide OP to a solution by asking questions. This will help the OP understand the potential problem in a logical manner, similar to the [Socratic method](https://en.wikipedia.org/wiki/Socratic_method). Giving direct answers does not help the OP understand the problem nor the solution;  
-     2). Giving solutions to posts requesting help with little or no effort, will result in you being muted for 24 hours or being blocked from the group; 
-     3). Please be careful when giving advice to newcomers who are still learning the basics. Keep in mind that many beginner problems are not about getting the answer, but going through the process of solving the problem in a logical way. For example, in many cases reading the CSV is not about CSV it is just used as a teaching tool for iteration and basic problem solving 
+     2). Giving solutions to posts requesting help with little or no effort, will result in you being muted for 24 hours or being blocked from the group;   
+     3). Please be careful when giving advice to newcomers who are still learning the basics. Keep in mind that many beginner problems are not about getting the answer, but going through the process of solving the problem in a logical way. For example, in many cases reading the CSV is not about CSV it is just used as a teaching tool for iteration and basic problem solving;   
      4). If you want to follow the Post, please refrain from random comments, it just pollutes the thread. Facebook has a simple method to allow you to follow, just select "Turn on notifications for this post"; and  
      5). [Post-Thread Hijacking](https://www.urbandictionary.com/define.php?term=Thread%20Hijacking) will not be tolerated, e.g. asking for help about a problem you are having, etc. Create a new post.
 
