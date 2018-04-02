@@ -12,5 +12,5 @@
 7) Paste the URL into you post
 
 ## Example - How to Use a Pastebin (dpaste)
-![Pastebin Example](https://github.com/pythonprogramming-group/python_group/wiki/resources/dpaste.jpg)
+![Pastebin Example](https://s3.ca-central-1.amazonaws.com/python-programming-group/images/dpaste.jpg)
 
