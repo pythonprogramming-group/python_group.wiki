@@ -1,5 +1,5 @@
 * [Group on Facebook](https://www.facebook.com/groups/python.programmers/)
-* [Group Guidelines](https://github.com/pythonprogramming-group/python_group/wiki/group-guidelines)
+* [Group Guidelines](https://github.com/pythonprogramming-group/python_group/wiki/Group-Guidelines)
 * [FAQ](https://github.com/pythonprogramming-group/python_group/wiki/FAQ)
-* [Recommended Resources](https://github.com/pythonprogramming-group/python_group/wiki/recommended-resources)
-* [Advanced Topics](https://github.com/pythonprogramming-group/python_group/wiki/python-concepts)
+* [Recommended Resources](https://github.com/pythonprogramming-group/python_group/wiki/Recommended-Resources)
+* [Advanced Topics](https://github.com/pythonprogramming-group/python_group/wiki/Advanced-Topics)
