@@ -1,4 +1,4 @@
-# FAQ: Frequently Asked Questions
+# Incomplete
 
 ## What is the purpose of the group?
 To facilitate the learning of Python and promote the Python Programming Languate. Post should be directly related to Python, be it a question you have, a point of discussion, etc.. We will help programmers of all levels, but please note that we are not here to do your homework. The group can be very helpful provided you show effort to resolve the problem on your own, and follow the guidelines for posting questions. The purpose of the group is not to promote your youtube channel or web blog. 
@@ -38,15 +38,10 @@ Some things to consider, check that the module is in active development by visit
 * [Awesome Python](https://awesome-python.com/)
 * [Django](https://djangopackages.org/)
 
-
-
 ## How do I convert my Python code to an exe?
 pass
 
 ## How do I deploy my web application?
-pass
-
-## Can I do&nbsp;...&nbsp with Python?
 pass
 
 ## How can I&nbsp;...&nbsp;?
@@ -54,9 +49,10 @@ There are many ways to solve a problem. Try to solve it on your own. Break down 
 Show us what ideas you have already, so we can comment on that. State your goal. Ask **specific questions** that can be answered. Or hire someone to do it for you. Our group is for those who want to learn. Don’t expect us to do your work for you. We are here to help learning, not to do your code.  
  
 ## Can I use Python to create Android Applications? 
+pass
 
 ## Does anyone know about _XYZ_?
-We are over 94 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Learn how to post questions here](./How-To-Post-Questions).
+We are over 98,000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Learn how to post questions here](./How-To-Post-Questions).
 
 ## How does _XYZ_ work? 
 Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.
