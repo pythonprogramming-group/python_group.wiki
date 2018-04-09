@@ -3,7 +3,7 @@
 ## What is the purpose of the group?
 To facilitate the learning of Python and promote the Python Programming Languate. Post should be directly related to Python, be it a question you have, a point of discussion, etc.. We will help programmers of all levels, but please note that we are not here to do your homework. The group can be very helpful provided you show effort to resolve the problem on your own, and follow the guidelines for posting questions. The purpose of the group is not to promote your youtube channel or web blog. 
 
-Yes, we help newcomers but we are not here to hold your hand, be prepared to answer the question "What have you tried?" 
+Yes, we help newcomers but we are not here to hold your hand, be prepared to answer the question ["What have you tried?"](https://mattgemmell.com/what-have-you-tried/) 
 
 ## How do install Python?
 Depending upon your operating system Python may already be installed, Mac OS, and most versions of Linux already have Python installed. It is important not to remove. Additional help can be found here, [The Hitchhiker's Guide to Python - Properly Installing Python](http://docs.python-guide.org/en/latest/starting/installation/)
