@@ -1,6 +1,6 @@
 1. All members of Python Programming Language Group are expected to follow the [Python Community Code of Conduct.](https://www.python.org/psf/codeofconduct/)
 
-2. Do not private message admins or moderators to ask questions. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages.
+2. Do not private message admins or moderators to ask questions. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
 
 3. **Do not paste your code into a post, with Python indentation == code**; FB removes critical formatting. If your code contains indentation, or is longer than 5 lines, then use of a pastebin is mandatory. Options for sharing your code in a post, choose 1 of the following methods:    
      1). [repl.it](https://repl.it/languages/python3) Repl allows you to run, save code, and share code;  
@@ -16,7 +16,7 @@
 
 5. **Asking Questions** If you have tried, and your code still does not work, tell the forum what you have done, ask for guidance. No one can help, if you do not explain the problem. If there is an error, show the traceback(complete error message). If there is a logic error, explain the problem.  
 
-6. If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/) General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html)  
+6. If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/). General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html)  
 
 7. Please **do not ask the group to teach you Python or mentor you**. Use the resources available in the [Recommended Resources]((https://github.com/pythonprogramming-group/python_group/wiki/recommended-resources)) to teach yourself. Some struggle is part of learning.  
 
@@ -29,19 +29,17 @@
      2). Giving solutions to posts requesting help with little or no effort, will result in you being muted for 24 hours or being blocked from the group;   
      3). Please be careful when giving advice to newcomers who are still learning the basics. Keep in mind that many beginner problems are not about getting the answer, but going through the process of solving the problem in a logical way. For example, in many cases reading the CSV is not about CSV it is just used as a teaching tool for iteration and basic problem solving;   
      4). If you want to follow the Post, please refrain from random comments, it just pollutes the thread. Facebook has a simple method to allow you to follow, just select "Turn on notifications for this post"; and  
-     5). [Post-Thread Hijacking](https://www.urbandictionary.com/define.php?term=Thread%20Hijacking) will not be tolerated, e.g. asking for help about a problem you are having, etc. Create a new post.
+     5). [Post-Thread Hijacking](https://www.urbandictionary.com/define.php?term=Thread%20Hijacking) will not be tolerated, e.g. asking for help about a problem you are having, etc.. Create a new post.
 
-11. If you need guidance setting up your Python Dev Environment please read [The Hitchhiker's Guide to Python: Your Development Environment](http://docs.python-guide.org/en/latest/dev/env/) Real Python have a good guide as well [Python IDEs and Code Editors (Guide)](https://realpython.com/python-ides-code-editors-guide/).     
+11. If you need guidance setting up your Python Dev Environment, please read [The Hitchhiker's Guide to Python: Your Development Environment](http://docs.python-guide.org/en/latest/dev/env/). Real Python have a good guide as well [Python IDEs and Code Editors (Guide)](https://realpython.com/python-ides-code-editors-guide/).     
 
-13. Posts should not contain multiple questions, please use one post per question or problem.
+12. Posts should not contain multiple questions, please use one post per question or problem.
 
-14. Job Postings must adhere to the document, [Job Postings](./Job-Postings)
+13. Job Postings must adhere to the document, [Job Postings](./Job-Postings)
 
-15. No solicitation or posting of pirated books, software, and/or materials.
+14. No solicitation or posting of pirated books, software, and/or materials.
 
-16. Do not send the Admins/Mods PMs for help, this is a group. Do not send the Admins/Mods unsolicated friend requests.
-
-16. The group's purpose is not member self-promotion.  
+15. The group's purpose is not member self-promotion.  
      1). If your first post is you promoting your youtube channel, personal blog(video or written), Facebook Page/Group, etc. it will likely be your first and last post in the group;  
      2). We support regular member's blogs, etc. once they are vetted for quality; and    
      3). We encourage member's to show project of interest. If you create a project using Python, please ensure to include the link to your code repo on GitHub, Bitbucket, Gitlab etc..
