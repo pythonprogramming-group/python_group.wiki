@@ -2,4 +2,4 @@
 * [Group Guidelines](https://github.com/pythonprogramming-group/python_group/wiki/Group-Guidelines)
 * [FAQ](https://github.com/pythonprogramming-group/python_group/wiki/FAQ)
 * [Recommended Resources](https://github.com/pythonprogramming-group/python_group/wiki/Recommended-Resources)
-* [Advanced Topics](https://github.com/pythonprogramming-group/python_group/wiki/Intermediate-Topics)
+* [Intermediate Topics](https://github.com/pythonprogramming-group/python_group/wiki/Intermediate-Topics)
