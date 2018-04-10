@@ -1,6 +1,6 @@
 1. All members of Python Programming Language Group are expected to follow the [Python Community Code of Conduct.](https://www.python.org/psf/codeofconduct/)
 
-2. Do not private message admins or moderators to ask questions. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
+2. Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
 
 3. **Do not paste your code into a post, with Python indentation == code**; FB removes critical formatting. If your code contains indentation, or is longer than 5 lines, then use of a pastebin is mandatory. Options for sharing your code in a post, choose 1 of the following methods:    
      1). [repl.it](https://repl.it/languages/python3) Repl allows you to run, save code, and share code;  
