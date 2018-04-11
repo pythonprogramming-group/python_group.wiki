@@ -11,6 +11,9 @@ Depending upon your operating system Python may already be installed, Mac OS, an
 ## Which version of Python should I install?
 Python 3.6. If you are using Mac OS or Linux do not attempt to remove the existing installation of Python. For Mac you can use Homebrew to help manage
 
+## How long does it take to learn Python? What is the fastest way to learn Python?
+Learning is a personal matter. It takes years for most people to master Python, but for the average person within a few weeks of hard work you will learn the many of fundamentals to help you write basic programs. If you have previous programming experience this will of course speed up the learning process. We suggest instead of asking "How fast can I learn Python", stop asking superflous questions and just begin.
+
 ## How do I install package/module?
 In the majority of case pip, Python's official package manager is used to install packages. Go to the documentation or repository for the package and follow the installation guidelines. 
 
