@@ -6,7 +6,7 @@ How to learn to program is one of the most asked questions on programming forums
 Pick one primary source to learn from, this source should be comprehensive. There is no quick way to learn. If you pick something else, you will miss key fundamentals of Python. Many newcomers get caught up in a trap of finding the best book, video. There are is no best, there are many good ones.  
 
 1. Install Python 3 from the official website, Python 2 is coming to the end of its life, it served us well but it now considered legacy. Ignore any suggestions that Python 3 is not as good as Python 2;  
-**Notes for Windows Users:** 
+**Notes for Windows Users:**  
   1). Do not install Python 3.4, if you encounter errors, update your computer;  
   2). When you run the Python installer, right click + shift and "Run as Administrator"; and  
   3). Make certain you check the option to add Python to your system path.  
