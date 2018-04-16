@@ -14,7 +14,7 @@ Pick one primary source to learn from, this source should be comprehensive. Ther
 2. You will need a way to edit your code, there are various options.   
   1). Python comes with Idle which you can use to edit code;  
   2). A Code/Text editor, examples include Notepad++, Atom, Sublime Text 3, Vim. Many professional programmers use code editors, and most can be configured/customized for Python;  
-  3). An IDE, examples of this include PyCharm, Geanie, Visual Studio Code. If you choose this option be prepared to learn how the IDE works. An IDE can be complex, and without understanding it you will easily get frustrated.  
+  3). An Integrated Development Editor, examples of this include PyCharm, Geany, Visual Studio Code. If you choose this option be prepared to learn how the IDE works. An IDE can be complex, and without understanding it you will easily get frustrated.  
   
   If you need help setting up your environment, this is a great place to go, The Hitchhiker’s Guide to Python;  
 
