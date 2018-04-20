@@ -8,7 +8,7 @@ Regardless if you are brand new to programming or more experienced, the rules ap
 
 2. Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
 
-3. **Post about code debugging.**  
+3. **Posts seeking help about code debugging.**  
 
    1). A detailed description of the problem;  
    2). A minimal, easily runnable, and well-formatted program that demonstrates your problem;  
@@ -18,9 +18,9 @@ Regardless if you are brand new to programming or more experienced, the rules ap
      2). Use a code pastebin service/website like, http://dpaste.de/ , https://gist.github.com/, etc. Using a pastebin service is simple, it uses copy + paste;     
      3). The fact that you may not know how to use a paste bin service, is no excuse. Usage is simple, copy + paste, like the name implies. If you do not know how to use a pastebin, detailed steps are linked here => [How to Use a Pastebin](https://github.com/pythonprogramming-group/python_group/wiki/How-To-Use-Pastebin); or  
      4). Link to your **github**, or **bitbucket** repo  
-      **Notes:**  
-      * **Do not upload code files**, posts with attachments will be removed without warning; and    
-      * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
+         **Notes:**  
+         * **Do not upload code files**, posts with attachments will be removed without warning; and    
+         * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
  
 4. If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
 
