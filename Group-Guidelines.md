@@ -8,15 +8,19 @@ Regardless if you are brand new to programming or more experienced, the rules ap
 
 2. Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
 
-3. **Do not paste your code into a post, with Python indentation == code**; FB removes critical formatting. If your code contains indentation, or is longer than 5 lines, then use of a pastebin is mandatory. Options for sharing your code in a post, choose 1 of the following methods:    
+3. **Post about code debugging.**. 
+
+    1) A detailed description of the problem.
+    2) A minimal, easily runnable, and well-formatted program that demonstrates your problem.
+    3) The output you expected and what you got instead. If you got an error, include the full traceback/error message.
+    4) Do not paste your code into a post, with Python indentation == code**; FB removes critical formatting. If your code contains indentation, or is longer than 5 lines, then use of a pastebin is mandatory. Options for sharing your code in a post, choose 1 of the following methods:    
      1). [repl.it](https://repl.it/languages/python3) Repl allows you to run, save code, and share code;  
      2). Use a code pastebin service/website like, http://dpaste.de/ , https://gist.github.com/, etc. Using a pastebin service is simple, it uses copy + paste;     
      3). The fact that you may not know how to use a paste bin service, is no excuse. Usage is simple, copy + paste, like the name implies. If you do not know how to use a pastebin, detailed steps are linked here => [How to Use a Pastebin](https://github.com/pythonprogramming-group/python_group/wiki/How-To-Use-Pastebin); or  
      4). Link to your **github**, or **bitbucket** repo  
      **Notes:**  
-      1) **Do not upload code files**, posts with attachments will be removed without warning;   
-      2) You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable; and   
-      3) All code forums require use a pastebin, or code formatting, regardless of level of learning.
+      * **Do not upload code files**, posts with attachments will be removed without warning; and    
+      * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
  
 4. If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
 

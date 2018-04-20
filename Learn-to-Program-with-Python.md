@@ -58,3 +58,6 @@ Eventually complete several non-trivial projects using that language.
 ## Here are some things we recommend you avoid doing:
 Don't just simply passively follow along whatever resource you're using. Do the exercises and homework assignments; practice is an absolutely essential part of learning to code.
 Don't stop learning once you've completed a tutorial. Programming is the kind of field where there's always something new to learn."
+
+## Reddit's Learn Programming has a very comprehensive guide on Getting Started, if you still need more
+https://www.reddit.com/r/learnprogramming/wiki/faq#wiki_getting_started
