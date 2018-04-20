@@ -1,3 +1,9 @@
+Regardless if you are brand new to programming or more experienced, the rules apply to all members. If you do not understand a point in the rules, simply ask for clarification.
+
+### Not following the rules may result in your post being deleted, you being muted, and/or being blocked permanently from the group
+
+### Posts seeking help with coding problems, not adhering to the points below will be locked until the OP updates their post with all relevent detail and formatted as per point 3.
+
 1. All members of Python Programming Language Group are expected to follow the [Python Community Code of Conduct.](https://www.python.org/psf/codeofconduct/)
 
 2. Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
@@ -16,7 +22,7 @@
 
 5. **Asking Questions** If you have tried, and your code still does not work, tell the forum what you have done, ask for guidance. No one can help, if you do not explain the problem. If there is an error, show the traceback(complete error message). If there is a logic error, explain the problem.  
 
-6. If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/). General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html)  
+6. If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/). General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html). Wondering how Python stacks up against other languages [Comparing Python to Other Languages](https://www.python.org/doc/essays/comparisons/)  
 
 7. Please **do not ask the group to teach you Python or mentor you**. Use the resources available in the [Recommended Resources]((https://github.com/pythonprogramming-group/python_group/wiki/recommended-resources)) to teach yourself. Some struggle is part of learning.  
 
@@ -30,6 +36,7 @@
      3). Please be careful when giving advice to newcomers who are still learning the basics. Keep in mind that many beginner problems are not about getting the answer, but going through the process of solving the problem in a logical way. For example, in many cases reading the CSV is not about CSV it is just used as a teaching tool for iteration and basic problem solving;   
      4). If you want to follow the Post, please refrain from random comments, it just pollutes the thread. Facebook has a simple method to allow you to follow, just select "Turn on notifications for this post"; and  
      5). [Post-Thread Hijacking](https://www.urbandictionary.com/define.php?term=Thread%20Hijacking) will not be tolerated, e.g. asking for help about a problem you are having, etc.. Create a new post.
+     6) When helping, if you post code, please use a code service as explained in point 3.  
 
 11. If you need guidance setting up your Python Dev Environment, please read [The Hitchhiker's Guide to Python: Your Development Environment](http://docs.python-guide.org/en/latest/dev/env/). Real Python have a good guide as well [Python IDEs and Code Editors (Guide)](https://realpython.com/python-ides-code-editors-guide/).     
 
@@ -44,7 +51,7 @@
      2). We support regular member's blogs, etc. once they are vetted for quality; and    
      3). We encourage member's to show project of interest. If you create a project using Python, please ensure to include the link to your code repo on GitHub, Bitbucket, Gitlab etc..
 
-### Not following the rules may result in your post being deleted, you being muted, and/or being blocked permanently from the group
+
 
 ### Python is fun, so have fun! Python is powerful so go and build!  
 

@@ -10,6 +10,7 @@
 
 ## Coding Challenges/Practise Exercises  
 * [Bob Belderbos and PyBites => Python Code Challenge](https://codechalleng.es/challenges);  
+* [Reddit Daily Programmer](https://www.reddit.com/r/dailyprogrammer/)
 * Michigan State - [CS1 Python Programming Projects Archive](http://www.cse.msu.edu/~cse231/PracticeOfComputingUsingPython/index.php);    
 * [Project Euler](https://projecteuler.net);   
 * [exercism io](http://exercism.io/languages/python/about);   
