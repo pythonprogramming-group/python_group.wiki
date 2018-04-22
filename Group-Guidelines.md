@@ -22,9 +22,9 @@ Regardless if you are brand new to programming or more experienced, the rules ap
          * **Do not upload code files**, posts with attachments will be removed without warning; and    
          * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
  
-4. If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
+4. **Posts seeking help about a conceptual problem** include the following:
 
-5. **Asking Questions** If you have tried, and your code still does not work, tell the forum what you have done, ask for guidance. No one can help, if you do not explain the problem. If there is an error, show the traceback(complete error message). If there is a logic error, explain the problem.  
+5. If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)    
 
 6. If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/). General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html). Wondering how Python stacks up against other languages [Comparing Python to Other Languages](https://www.python.org/doc/essays/comparisons/)  
 
@@ -54,6 +54,8 @@ Regardless if you are brand new to programming or more experienced, the rules ap
      1). If your first post is you promoting your youtube channel, personal blog(video or written), Facebook Page/Group, etc. it will likely be your first and last post in the group;  
      2). We support regular member's blogs, etc. once they are vetted for quality; and    
      3). We encourage member's to show project of interest. If you create a project using Python, please ensure to include the link to your code repo on GitHub, Bitbucket, Gitlab etc..
+
+16. Questions about Python, life decisions and jobs, this cannot be answered by us. This depends upon many factors, location, etc. And you can research this yourself. Python is very popular and rising. Your first stop should be to go to the source and read about Python, from python.org. If you have questions about starting a career in technology and programming, check out Reddit's (CSCareerQuestions)[https://www.reddit.com/r/cscareerquestions/] (as well as their excellent (FAQ)[https://www.reddit.com/r/cscareerquestions/wiki/index]).
 
 
 
