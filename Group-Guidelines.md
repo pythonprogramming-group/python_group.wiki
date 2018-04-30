@@ -22,8 +22,8 @@ Regardless if you are brand new to programming or more experienced, the rules ap
          * **Do not upload code files**, posts with attachments will be removed without warning; and    
          * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
  
-4. **Posts seeking help about a conceptual problem** :
-   1). Get out a piece of paper and pen, or something similar and solve the problem in plain language and/or use a flow chart. Break the problem down into smaller managable parts, solve each smaller part. Then build your program incrementally until the main problem is solved. Some great advice from From Talk Python Episode #114: Empowering developers at the Hidden Genius project: "We always have to [solve] the algorithm first, before we even touch the keyboard." 
+4. **Posts seeking help about a conceptual problem** :  
+   1). Get out a piece of paper and pen, or something similar and solve the problem in plain language and/or use a flow chart. Break the problem down into smaller managable parts, solve each smaller part. Then build your program incrementally until the main problem is solved. Some great advice from From Talk Python Episode #114: Empowering developers at the Hidden Genius project: "We always have to [solve] the algorithm first, before we even touch the keyboard."; and    
    2). Explain how you have tried to resolve this on your own, the group is helpful but the group is not a substitute for reading the documentation or searching the web.  
 
 5. If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)    
