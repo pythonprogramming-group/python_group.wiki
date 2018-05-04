@@ -1,20 +1,20 @@
 # Incomplete
 
-## What is the purpose of the group?
+## <a href="#">What is the purpose of the group?</a></li>
 To facilitate the learning of Python and promote the Python Programming Languate. Post should be directly related to Python, be it a question you have, a point of discussion, etc.. We will help programmers of all levels, but please note that we are not here to do your homework. The group can be very helpful provided you show effort to resolve the problem on your own, and follow the guidelines for posting questions. The purpose of the group is not to promote your youtube channel or web blog. 
 
 Yes, we help newcomers but we are not here to hold your hand, be prepared to answer the question ["What have you tried?"](https://mattgemmell.com/what-have-you-tried/) 
 
-## How do install Python?
-Depending upon your operating system Python may already be installed, Mac OS, and most versions of Linux already have Python installed. It is important not to remove. Additional help can be found here, [The Hitchhiker's Guide to Python - Properly Installing Python](http://docs.python-guide.org/en/latest/starting/installation/)
-
-## Which version of Python should I install?
+## <a href="#">Which version of Python should I install?</a></li>
 Python 3.6. If you are using Mac OS or Linux do not attempt to remove the existing installation of Python. For Mac you can use Homebrew to help manage
 
-## How long does it take to learn Python? What is the fastest way to learn Python?
+## <a href="#">How do install Python?</a></li>
+Depending upon your operating system Python may already be installed, Mac OS, and most versions of Linux already have Python installed. It is important not to remove. Additional help can be found here, [The Hitchhiker's Guide to Python - Properly Installing Python](http://docs.python-guide.org/en/latest/starting/installation/)
+
+## <a href="#">How long does it take to learn Python? What is the fastest way to learn Python?</a></li>
 Learning is a personal matter. It takes years for most people to master Python, but for the average person within a few weeks of hard work you will learn the many of fundamentals to help you write basic programs. If you have previous programming experience this will of course speed up the learning process. We suggest instead of asking "How fast can I learn Python", stop asking superflous questions and just begin.
 
-## How do I install package/module?
+## <a href="#">How do I install package/module?</a></li>
 In the majority of case pip, Python's official package manager is used to install packages. Go to the documentation or repository for the package and follow the installation guidelines. 
 
 It is best practise to install packages inside a virtualenv.
@@ -32,10 +32,10 @@ Questions that are written in accordance with the [Guidelines](./Group-Guideline
 ## Can we create a WhatsApp group?
 No! Never use WhatsApp with strangers! Such a group on WhatsApp would be used by criminals to attack other users. They would see your phone number and they can lure you to malicious websites.
 
-## I need an idea for a project?
+## <a href="#">I need an idea for a project?</a></li>
 It is not our role to give you ideas. Good ideas are a commodity. We do have a document that will help you will some ideas.
 
-## What are the best Python modules? What is the best Python module to do _XYZ_?
+## <a href="#">What are the best Python modules? What is the best Python module to do _XYZ_?</a></li>
 Some things to consider, check that the module is in active development by visiting the code repository. Review the documentation, if the documentation is poor you may want to consider another package.
 * [PyPi - Official Python Package Index ](https://pypi.python.org/pypi)
 * [Awesome Python](https://awesome-python.com/)
@@ -47,14 +47,14 @@ pass
 ## How do I deploy my web application?
 pass
 
-## How can I&nbsp;...&nbsp;?
+## H<a href="#">ow can I&nbsp;...&nbsp;?
 There are many ways to solve a problem. Try to solve it on your own. Break down the problem and search the web to find ideas.  
 Show us what ideas you have already, so we can comment on that. State your goal. Ask **specific questions** that can be answered. Or hire someone to do it for you. Our group is for those who want to learn. Don’t expect us to do your work for you. We are here to help learning, not to do your code.  
  
 ## Can I use Python to create Android Applications? 
 pass
 
-## Does anyone know about _XYZ_?
+## <li><a href="#">Does anyone know about _XYZ_?</a></li>
 We are over 98,000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Learn how to post questions here](./How-To-Post-Questions).
 
 ## How does _XYZ_ work? 
