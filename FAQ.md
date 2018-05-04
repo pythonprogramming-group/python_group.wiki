@@ -1,6 +1,6 @@
 # Incomplete
 
-## <a href="#">What is the purpose of the group?</a></li>
+## <a name="purpose">What is the purpose of the group?</a></li>
 To facilitate the learning of Python and promote the Python Programming Languate. Post should be directly related to Python, be it a question you have, a point of discussion, etc.. We will help programmers of all levels, but please note that we are not here to do your homework. The group can be very helpful provided you show effort to resolve the problem on your own, and follow the guidelines for posting questions. The purpose of the group is not to promote your youtube channel or web blog. 
 
 Yes, we help newcomers but we are not here to hold your hand, be prepared to answer the question ["What have you tried?"](https://mattgemmell.com/what-have-you-tried/) 
