@@ -13,22 +13,22 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
 [4.](#private-message) Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
 
 [5.](#seeking-help1) **Posts seeking help about code debugging** include the following:  
-   1). A detailed description of the problem;  
-   2). A minimal, easily runnable, and well-formatted program that demonstrates your problem;  
-   3). The output you expected and what you got instead. If you got an error, include the full traceback/error message; and    
-   4). Do not paste your code into a post, with Python indentation == code. FB removes critical formatting. If your code contains indentation, or is longer than 5 lines, then use of a pastebin is mandatory. 
+     1). A detailed description of the problem;  
+     2). A minimal, easily runnable, and well-formatted program that demonstrates your problem;  
+     3). The output you expected and what you got instead. If you got an error, include the full traceback/error message; and    
+     4). Do not paste your code into a post, with Python indentation == code. FB removes critical formatting. If your code contains indentation, or is longer than 5 lines, then use of a pastebin is mandatory. 
 
-   **Options for sharing your code in a post:**      
-       1). [repl.it](https://repl.it/languages/python3) Repl allows you to run, save code, and share code;  
-       2). Use a code pastebin service/website like, http://dpaste.de/ , https://gist.github.com/, etc. Not knowing how to use a paste bin service, is no excuse. Usage is basic, copy + paste, like the name implies. Detailed steps are linked here => [How to Use a Pastebin](https://github.com/pythonprogramming-group/python_group/wiki/How-To-Use-Pastebin); or  
-       3). Link to your **github**, or **bitbucket** repo  
-         **Notes:**  
-         * **Do not upload files**, posts with attachments will be removed without warning; and    
-         * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
+     **Options for sharing your code in a post:**      
+         1). [repl.it](https://repl.it/languages/python3) Repl allows you to run, save code, and share code;  
+         2). Use a code pastebin service/website like, http://dpaste.de/ , https://gist.github.com/, etc. Not knowing how to use a paste bin service, is no excuse. Usage is basic, copy + paste, like the name implies. Detailed steps are linked here => [How to Use a Pastebin](https://github.com/pythonprogramming-group/python_group/wiki/How-To-Use-Pastebin); or  
+         3). Link to your **github**, or **bitbucket** repo  
+           **Notes:**  
+           * **Do not upload files**, posts with attachments will be removed without warning; and    
+           * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
  
 [6.](#seeking-help2) **Posts seeking help about a conceptual problem** :  
-   1). Get out a piece of paper and pen, or something similar and solve the problem in plain language and/or use a flow chart. Break the problem down into smaller managable parts, solve each smaller part. Then build your program incrementally until the main problem is solved. Some great advice from From Talk Python Episode #114: Empowering developers at the Hidden Genius project: "We always have to [solve] the algorithm first, before we even touch the keyboard."; and    
-   2). Explain how you have tried to resolve this on your own, the group is helpful but the group is not a substitute for reading the documentation or searching the web.  
+     1). Get out a piece of paper and pen, or something similar and solve the problem in plain language and/or use a flow chart. Break the problem down into smaller managable parts, solve each smaller part. Then build your program incrementally until the main problem is solved. Some great advice from From Talk Python Episode #114: Empowering developers at the Hidden Genius project: "We always have to [solve] the algorithm first, before we even touch the keyboard."; and    
+     2). Explain how you have tried to resolve this on your own, the group is helpful but the group is not a substitute for reading the documentation or searching the web.  
 
 [7.](#amb_link) Submissions that are simply a link and nothing else will be removed indiscriminately.
 
