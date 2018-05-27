@@ -4,9 +4,9 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
 
 ### Posts seeking help with coding problems, not adhering to the points below will be locked until the OP updates their post with all relevent detail and formatted as per point 3.
 
-<a href="#purpose">1.</a> The purpose of international groups is to be a global meeting point. So we need a reference language and this is English.  
+[1.](#purpose") The purpose of international groups is to be a global meeting point. So we need a reference language and this is English.  
 
-<a href="#new-python">1.</a> If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
+[1.](#new-python") If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
 
 <a href="#conduct">1.</a> All members of Python Programming Language Group are expected to follow the [Python Community Code of Conduct.](https://www.python.org/psf/codeofconduct/)
 
