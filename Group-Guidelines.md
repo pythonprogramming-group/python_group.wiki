@@ -4,15 +4,15 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
 
 ### Posts seeking help with coding problems, not adhering to the points below will be locked until the OP updates their post with all relevent detail and formatted as per point 3.
 
-[1.](#purpose) The **purpose** of international groups is to be a global meeting point. So we need a reference language and this is English.  
+[01.](#purpose) The **purpose** of international groups is to be a global meeting point. So we need a reference language and this is English.  
 
-[2.](#new-python) If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
+[02.](#new-python) If you are **New to Python** and need some advice on where to begin learning, start here => [Learning to Program with Python](https://github.com/pythonprogramming-group/python_group/wiki/Learn-to-Program-with-Python)  
 
-[3.](#conduct) All members of Python Programming Language Group are expected to follow the [Python Community Code of Conduct.](https://www.python.org/psf/codeofconduct/)
+[03.](#conduct) All members of Python Programming Language Group are expected to follow the [Python Community Code of Conduct.](https://www.python.org/psf/codeofconduct/)
 
-[4.](#private-message) Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
+[04.](#private-message) Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
 
-[5.](#seeking-help1) **Posts seeking help about code debugging** include the following:  
+[05.](#seeking-help1) **Posts seeking help about code debugging** include the following:   
      1). A detailed description of the problem;  
      2). A minimal, easily runnable, and well-formatted program that demonstrates your problem;  
      3). The output you expected and what you got instead. If you got an error, include the full traceback/error message; and    
@@ -26,15 +26,15 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
            * **Do not upload files**, posts with attachments will be removed without warning; and    
            * You can include a screenshot of your code, provided you have used 1 of the above 3 options. While a picture may be helpful, expecting someone to retype your code to help you is unreasonable.
  
-[6.](#seeking-help2) **Posts seeking help about a conceptual problem** :  
+[06.](#seeking-help2) **Posts seeking help about a conceptual problem** :   
      1). Get out a piece of paper and pen, or something similar and solve the problem in plain language and/or use a flow chart. Break the problem down into smaller managable parts, solve each smaller part. Then build your program incrementally until the main problem is solved. Some great advice from From Talk Python Episode #114: Empowering developers at the Hidden Genius project: "We always have to [solve] the algorithm first, before we even touch the keyboard."; and    
      2). Explain how you have tried to resolve this on your own, the group is helpful but the group is not a substitute for reading the documentation or searching the web.  
 
-[7.](#amb_link) Submissions that are simply a link and nothing else will be removed indiscriminately.
+[07.](#amb_link) Submissions that are simply a link and nothing else will be removed indiscriminately.  
 
-[8.](#python-faqs) If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/). General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html). Wondering how Python stacks up against other languages [Comparing Python to Other Languages](https://www.python.org/doc/essays/comparisons/)  
+[08.](#python-faqs) If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/). General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html). Wondering how Python stacks up against other languages [Comparing Python to Other Languages](https://www.python.org/doc/essays/comparisons/)   
 
-[9.](#seeking-mentor) Please **do not ask the group to teach you Python or mentor you**. Use the resources available in the [Recommended Resources]((https://github.com/pythonprogramming-group/python_group/wiki/recommended-resources)) to teach yourself. Some struggle is part of learning.  
+[09.](#seeking-mentor) Please **do not ask the group to teach you Python or mentor you**. Use the resources available in the [Recommended Resources]((https://github.com/pythonprogramming-group/python_group/wiki/recommended-resources)) to teach yourself. Some struggle is part of learning.  
 
 [10.](#simple-search) **Easy web search questions are not permitted, and will be removed without warning.** If you search for a topic, and still do not understand, then please explain why.  
 
