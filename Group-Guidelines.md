@@ -61,7 +61,7 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
      2). We support regular member's blogs, etc. once they are vetted for quality; and    
      3). We encourage member's to show project of interest. If you create a project using Python, please ensure to include the link to your code repo on GitHub, Bitbucket, Gitlab etc..
 
-[18.](#life-decisions) Questions about Python, life decisions and jobs, this cannot be answered by us. This depends upon many factors, location, etc. And you can research this yourself. Python is very popular and rising. Your first stop should be to go to the source and read about Python, from python.org. If you have questions about starting a career in technology and programming, check out Reddit's [CSCareerQuestions](https://www.reddit.com/r/cscareerquestions/) as well as their excellent [FAQ](https://www.reddit.com/r/cscareerquestions/wiki/index).
+<a href="#18">18.</a> Questions about Python, life decisions and jobs, this cannot be answered by us. This depends upon many factors, location, etc. And you can research this yourself. Python is very popular and rising. Your first stop should be to go to the source and read about Python, from python.org. If you have questions about starting a career in technology and programming, check out Reddit's [CSCareerQuestions](https://www.reddit.com/r/cscareerquestions/) as well as their excellent [FAQ](https://www.reddit.com/r/cscareerquestions/wiki/index).
 
 
 
