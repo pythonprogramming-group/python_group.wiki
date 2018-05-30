@@ -12,7 +12,7 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
 
 [04.](#private-message) Do not send unsolicated private message to admins or moderators. All questions may be asked on the group wall and answered by any group member. We will not offer help through private messages. Do not send the Admins/Mods unsolicated friend requests.
 
-[05.](#seeking-help1) **Posts seeking help about code debugging** include the following:   
+<a href="#05">05.</a> **Posts seeking help about code debugging** include the following:   
      1). A detailed description of the problem;  
      2). A minimal, easily runnable, and well-formatted program that demonstrates your problem;  
      3). The output you expected and what you got instead. If you got an error, include the full traceback/error message; and    
@@ -30,7 +30,7 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
      1). Get out a piece of paper and pen, or something similar and solve the problem in plain language and/or use a flow chart. Break the problem down into smaller managable parts, solve each smaller part. Then build your program incrementally until the main problem is solved. Some great advice from From Talk Python Episode #114: Empowering developers at the Hidden Genius project: "We always have to [solve] the algorithm first, before we even touch the keyboard."; and    
      2). Explain how you have tried to resolve this on your own, the group is helpful but the group is not a substitute for reading the documentation or searching the web.  
 
-[07.](#amb_link) Submissions that are simply a link and nothing else will be removed indiscriminately.  
+[07.](#ambiguous) Submissions that are simply a link and nothing else will be removed indiscriminately.  
 
 [08.](#python-faqs) If you your question starts **"Can I use Python to make....What is Python used for...."** please go here: [Python Success Stories](https://www.python.org/about/success/). General questions about Python, you should go here first: [Python Frequently Asked Questions](https://docs.python.org/3/faq/general.html). Wondering how Python stacks up against other languages [Comparing Python to Other Languages](https://www.python.org/doc/essays/comparisons/)   
 
