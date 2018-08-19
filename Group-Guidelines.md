@@ -61,7 +61,9 @@ Welcome to our group. Regardless if you are brand new to programming or more exp
      2). We support regular member's blogs, etc. once they are vetted for quality; and    
      3). We encourage member's to show project of interest. If you create a project using Python, please ensure to include the link to your code repo on GitHub, Bitbucket, Gitlab etc..  
 
-18. Questions about Python, life decisions and jobs, this cannot be answered by us. This depends upon many factors, location, etc. And you can research this yourself. Python is very popular and rising. Your first stop should be to go to the source and read about Python, from python.org. If you have questions about starting a career in technology and programming, check out Reddit's [CSCareerQuestions](https://www.reddit.com/r/cscareerquestions/) as well as their excellent [FAQ](https://www.reddit.com/r/cscareerquestions/wiki/index).
+18. Posting of reference material, videos, blog posts will be accepted from established members of the group provided the material is current, and of a high quality. We suggest that your topic be new, explaining how to loop for example has been done expertly numerous times already, this is the same for most beginner topics.
+
+19. Questions about Python, life decisions and jobs, this cannot be answered by us. This depends upon many factors, location, etc. And you can research this yourself. Python is very popular and rising. Your first stop should be to go to the source and read about Python, from python.org. If you have questions about starting a career in technology and programming, check out Reddit's [CSCareerQuestions](https://www.reddit.com/r/cscareerquestions/) as well as their excellent [FAQ](https://www.reddit.com/r/cscareerquestions/wiki/index).
 
 
 
