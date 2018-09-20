@@ -1,6 +1,6 @@
 Welcome to our group. Regardless if you are brand new to programming or more experienced, the rules apply to all members. If you do not understand a point in the rules, simply ask for clarification. **Posts must be directly related to Python**  
 
-###TL;DR on getting help....  
+### TL;DR on getting help....  
 1.  **DO NOT** post unformatted code, pictures of code. Your post will be blocked until you fix it. Fix it == edit your post.  
 1.  Use https://dpaste.de for your code, copy + paste, then post the link generated into your post.  
 1.  Explain the problem, include the exact error message(if an error is raised).  
