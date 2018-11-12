@@ -52,9 +52,9 @@ Pick one primary source to learn from, this source should be comprehensive. Ther
 * [Python for Everybody](https://s3.ca-central-1.amazonaws.com/python-programming-group/books/Python+for+Everybody.pdf)
 
 ## Video - Note: If you pick this approach you will need to use a Python reference like the Python 3 documentation and use google search
-coursera.org 
-MIT Introduction to Computer Science and Programming in Python
-Microsoft Virtual Academy Python tutorial
+- coursera.org   
+- MIT Introduction to Computer Science and Programming in Python  
+- Microsoft Virtual Academy Python tutorial  
 * Sololearn, CodeAcademy - these places are good for practice, but they are not comprehensive. If you complete official Python Tutorial vs CodeAcademy, you will have a much more in depth knowledge of the Python Programming Language.  
 
 ## Some sound advice from https://www.reddit.com/r/learnprogramming/wiki/faq
