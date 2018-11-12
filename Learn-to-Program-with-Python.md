@@ -55,8 +55,9 @@ Pick one primary source to learn from, this source should be comprehensive. Ther
 coursera.org 
 MIT Introduction to Computer Science and Programming in Python
 Microsoft Virtual Academy Python tutorial
-* Sololearn, CodeAcademy - these places are good for practice, but they are not comprehensive. If you complete official Python Tutorial vs CodeAcademy, you will have a much more in depth knowledge of the Python Programming Language
-Some sound advice from https://www.reddit.com/r/learnprogramming/wiki/faq
+* Sololearn, CodeAcademy - these places are good for practice, but they are not comprehensive. If you complete official Python Tutorial vs CodeAcademy, you will have a much more in depth knowledge of the Python Programming Language.  
+
+## Some sound advice from https://www.reddit.com/r/learnprogramming/wiki/faq
 1. "Find some small problem or project that you're interested in tackling. You could try building a tool to solve a small problem in your life, or try implementing a program you find interesting from scratch. This project will help motivate you to continue to learn to code and will give you opportunities to practice applying what you're learning.
 Supplement that resource by searching the web and asking questions.
 Eventually complete several non-trivial projects using that language."
