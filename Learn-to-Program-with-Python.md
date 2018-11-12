@@ -57,12 +57,12 @@ MIT Introduction to Computer Science and Programming in Python
 Microsoft Virtual Academy Python tutorial
 * Sololearn, CodeAcademy - these places are good for practice, but they are not comprehensive. If you complete official Python Tutorial vs CodeAcademy, you will have a much more in depth knowledge of the Python Programming Language
 Some sound advice from https://www.reddit.com/r/learnprogramming/wiki/faq
-"Find some small problem or project that you're interested in tackling. You could try building a tool to solve a small problem in your life, or try implementing a program you find interesting from scratch. This project will help motivate you to continue to learn to code and will give you opportunities to practice applying what you're learning.
+1. "Find some small problem or project that you're interested in tackling. You could try building a tool to solve a small problem in your life, or try implementing a program you find interesting from scratch. This project will help motivate you to continue to learn to code and will give you opportunities to practice applying what you're learning.
 Supplement that resource by searching the web and asking questions.
-Eventually complete several non-trivial projects using that language.
+Eventually complete several non-trivial projects using that language."
 
-## Here are some things we recommend you avoid doing:
-Don't just simply passively follow along whatever resource you're using. Do the exercises and homework assignments; practice is an absolutely essential part of learning to code.
+2. **Here are some things they [and we] recommend you avoid doing**:
+"Don't just simply passively follow along whatever resource you're using. Do the exercises and homework assignments; practice is an absolutely essential part of learning to code.
 Don't stop learning once you've completed a tutorial. Programming is the kind of field where there's always something new to learn."
 
 ## Reddit's Learn Programming has a very comprehensive guide on Getting Started, if you still need more
