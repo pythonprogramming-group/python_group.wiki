@@ -1,11 +1,11 @@
-# Django - Learn
-**do not copy and paste, code out all examples** 
-## note:
-If you do try to use Django, without understanding how it works, you will waste days debugging simple things that are explained in the above tutorials. If you try to learn Django without at least understanding the fundamentals of Python, you will struggle.  
+
+**As per learning any new programming language, do not copy and paste, code out all examples** 
+
+### note: If you do try to use Django, without understanding how it works, you will waste days debugging simple things that are explained in the above tutorials. If you try to learn Django without at least understanding the fundamentals of Python, you will struggle.  
 
 1. Django is a Python framework, if you do not understand Python 3 you will struggle a lot.  
     1. At the minimum learn up to classes  
-    2. Read PEP8, https://pep8.org, the Python style guide  
+    2. Read [PEP8](https://pep8.org), the official Python style guide  
 
 
 2. Read the Mozilla guide to html forms, some newcomers fail to understand web forms, and the official Django tutorial does not give this important topic enough emphasis imho. 
