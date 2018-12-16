@@ -1,7 +1,7 @@
 
 **As per learning any new programming language, do not copy and paste, code out all examples** 
 
-### note: If you do try to use Django, without understanding how it works, you will waste days debugging simple things that are explained in the above tutorials. If you try to learn Django without at least understanding the fundamentals of Python, you will struggle.  
+#### note: If you do try to use Django, without understanding how it works, you will waste days debugging simple things that are explained in the following tutorials. If you try to learn Django without at least understanding the fundamentals of Python, you will struggle. You will also need to have a basic undertanding of HTML and CSS.
 
 1. Django is a Python framework, if you do not understand Python 3 you will struggle a lot.  
     1. At the minimum learn up to classes  
