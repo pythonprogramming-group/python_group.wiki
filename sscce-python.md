@@ -1,4 +1,4 @@
-# The SSCCE - Python
+# The SSCCE - Python (DRAFT - Needs work)
 
 ## Short, Self Contained, Correct (Compilable), Example
 
@@ -19,9 +19,7 @@ This depends on the group or forum. For a public forum, most readers will stop r
 
 If the GUI has 40 buttons not related to the problem, remove them. If they _are_ related to the problem (you remove them and the problem disappears) put one or two back in, if the problem reappears, include _only_ those one or two buttons.
 
-The array or table that is causing a problem may have a hundred entries, but again, if the problem can be seen with two or three entries, trim the example to that alone.
-
-If the problem is a GUI layout problem, trim all the processes (JavaScript/Java methods etc.) from behind it. On the other hand, if the app. has a GUI but the problem _is_ the processing, trim the GUI to a minimal version.
+The list, tuple or dictionary that is causing a problem may have a hundred entries, but again, if the problem can be seen with two or three entries, trim the example to that alone.
 
 If trimming a very large amount if code for others to see, you might trim out a part of it early on that you think is not related to the problem, yet the problem is fixed.
 

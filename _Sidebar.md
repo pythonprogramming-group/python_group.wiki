@@ -4,4 +4,5 @@
 * [FAQ](https://github.com/pythonprogramming-group/python_group/wiki/FAQ)
 * [Recommended Resources](https://github.com/pythonprogramming-group/python_group/wiki/Recommended-Resources)
 * [Intermediate Topics](https://github.com/pythonprogramming-group/python_group/wiki/Intermediate-Topics)
-* [Coding - Projects Ideas & Practise ](https://github.com/pythonprogramming-group/python_group/wiki/Coding-Projects-Practise)
+* [Coding - Projects Ideas & Practise ](https://github.com/pythonprogramming-group/python_group/wiki/Coding-Projects-Practise)  
+* [Learning Django ](https://github.com/pythonprogramming-group/python_group/wiki/Learning-Django)
