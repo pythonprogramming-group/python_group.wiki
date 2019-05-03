@@ -1,10 +1,11 @@
 ## OOP/Classes
-When to use OOP:  
-    * [Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)   
-
-    * [Stack Overflow: When should I use classes in Python](https://stackoverflow.com/questions/33072570/when-should-i-be-using-classes-in-python)  
+### When to use OOP:   
+* [Pycon - Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)    
+	
+*  [Stack Overflow: When should I use classes in Python](https://stackoverflow.com/questions/33072570/when-should-i-be-using-classes-in-python)    
     
-OOP Learning Resources:    
+    
+### OOP Learning Resources:    
 * [Python 3 Documentation](https://docs.python.org/3/tutorial/classes.html)
 
 * [Python's Class Development Toolkit - Core Python Developer Richard Hettinger](https://www.youtube.com/watch?v=HTLu2DFOdTg)
