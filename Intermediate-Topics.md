@@ -1,5 +1,5 @@
 ## OOP/Classes
-When to use OOP
+When to use OOP:
     * [Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)
     * [Stack Overflow: When should I use classes in Python](https://stackoverflow.com/questions/33072570/when-should-i-be-using-classes-in-python)
 
