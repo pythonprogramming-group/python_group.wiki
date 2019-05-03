@@ -1,9 +1,13 @@
 ## OOP/Classes
+When to use OOP
+    * [Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)
+    * [Stack Overflow: When should I use classes in Python](https://stackoverflow.com/questions/33072570/when-should-i-be-using-classes-in-python)
+
 * [Python 3 Documentation](https://docs.python.org/3/tutorial/classes.html)
 
 * [Python's Class Development Toolkit - Core Python Developer Richard Hettinger](https://www.youtube.com/watch?v=HTLu2DFOdTg)
 
-* Corey Schafer, self.learnpython six part video series on object-oriented programming in Python. 
+* Corey Schafer, self.learnpython six part video series on object-oriented programming in Python. *Highly Recommended*
   1) [Classes and Instances](https://www.youtube.com/watch?v=ZDa-Z5JzLYM)
   2) [Class Variables](https://www.youtube.com/watch?v=BJ-VvGyQxho)
   3) [classmethods and staticmethods](https://www.youtube.com/watch?v=rq8cL2XMM5M)
