@@ -1,10 +1,10 @@
 ## OOP/Classes
 ### When to use OOP:   
 * [Pycon - Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)    
-	
+
 *  [Stack Overflow: When should I use classes in Python](https://stackoverflow.com/questions/33072570/when-should-i-be-using-classes-in-python)    
-    
-    
+
+
 ### OOP Learning Resources:    
 * [Python 3 Documentation](https://docs.python.org/3/tutorial/classes.html)
 
@@ -19,6 +19,8 @@
   6) [Property Decorators - Getters, Setters, and Deleters](https://www.youtube.com/watch?v=jCzT9XFZ5bw)
 
 * [Voidspace Michael Foord](http://www.voidspace.org.uk/python/articles/OOP.shtml)
+
+* [Difference between Staticmethod and Classmethod - Stackoverflow](https://stackoverflow.com/questions/136097/what-is-the-difference-between-staticmethod-and-classmethod)
 
 * [Learning to Program(Object Oriented Programming) - Alan Gauld](http://www.alan-g.me.uk/l2p/index.htm)
 
@@ -52,4 +54,3 @@
 * [Python List Comprehension Tutorial(DataCamp) - Karlijn Willems](https://www.datacamp.com/community/tutorials/python-list-comprehension)
 
 * [List Comprehensions - Explain Like I'm 5 Python](https://rmotr.com/explain-like-im-five-python/list-comprehensions)
-
