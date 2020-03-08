@@ -5,7 +5,7 @@
 ## Steps to use [dpaste](http://dpaste.de/), other websites are similar
 1) Copy your code to the clipboard  
 
-2) Go to http://dpaste.de/  
+2) Go to http://dpaste.org/  
 
 3) Paste your code into the text area;  
 
