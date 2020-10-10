@@ -22,3 +22,6 @@
 
 ## Suggestions on Both  
 Reddit/r/learnprogramming - [Where Can I Find Practice Exercises And Project](https://www.reddit.com/r/learnprogramming/wiki/faq#wiki_where_can_i_find_practice_exercises_and_project_ideas.3F)
+
+## 100 Projects to build  
+* [A list of 100 Projects to build](https://github.com/aceking007/100ProjectsOfCode)  
